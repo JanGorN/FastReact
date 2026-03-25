@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.python-version
+uv.lock
+
+# Node / Frontend
+frontend/node_modules/
+frontend/build/
+npm-debug.log
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
